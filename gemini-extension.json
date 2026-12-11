@@ -1,0 +1,10 @@
+{
+  "name": "sengi",
+  "version": "1.0.0",
+  "description": "Candidate sourcing for recruiters: paste a role brief, get a ranked long list that shows the evidence for each must-have.",
+  "mcpServers": {
+    "sengi": {
+      "httpUrl": "https://mcp.sengi.ai/mcp"
+    }
+  }
+}

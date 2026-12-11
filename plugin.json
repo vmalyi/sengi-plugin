@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sengi",
+  "version": "1.0.0",
+  "description": "Candidate sourcing for recruiters: paste a role brief, get a ranked long list that shows the evidence for each must-have.",
+  "author": {
+    "name": "Sengi",
+    "url": "https://sengi.ai/?utm_source=registry&utm_medium=listing&utm_campaign=github-repo"
+  },
+  "homepage": "https://sengi.ai/?utm_source=registry&utm_medium=listing&utm_campaign=github-repo",
+  "repository": "https://github.com/vmalyi/sengi-plugin",
+  "license": "MIT",
+  "keywords": ["sengi", "mcp", "recruiting", "sourcing", "talent-acquisition"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "sengi": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
