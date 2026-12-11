@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "sengi": {"type": "http", "url": "https://mcp.sengi.ai/mcp"}
+  }
+}
